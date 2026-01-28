@@ -1,0 +1,11 @@
+[project]
+name = "pipeline-components-usage"
+version = "0.0.1"
+description = "This project is to demonstrate the use of pipeline components"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "kfp-components @ git+https://github.com/red-hat-data-services/pipelines-components@main",
+    "kfp==2.15.2",
+    "kfp-kubernetes==2.15.2"
+]
